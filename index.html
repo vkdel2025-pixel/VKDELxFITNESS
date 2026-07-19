@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VKDELxFITNESS | Premium Fitness</title>
+
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+background:#080808;
+color:white;
+
+}
+
+
+
+/* NAVBAR */
+
+
+nav{
+
+position:sticky;
+top:0;
+z-index:1000;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 8%;
+
+background:#111;
+
+box-shadow:0 5px 20px rgba(0,0,0,.5);
+
+}
+
+
+
+.logo{
+
+font-size:32px;
+font-weight:900;
+letter-spacing:1px;
+
+}
+
+
+.logo span{
+
+color:#00aaff;
+
+}
+
+
+
+nav ul{
+
+display:flex;
+list-style:none;
+
+}
+
+
+
+nav ul li{
+
+margin-left:30px;
+
+}
+
+
+
+nav ul li a{
+
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.3s;
+
+}
+
+
+
+nav ul li a:hover{
+
+color:#00aaff;
+
+}
+
+
+
+
+
+/* HERO SECTION */
+
+
+.hero{
+
+height:90vh;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+text-align:center;
+
+padding:20px;
+
+
+background:
+
+linear-gradient(
+rgba(0,0,0,.65),
+rgba(0,0,0,.65)
+),
+
+url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80");
+
+
+background-size:cover;
+background-position:center;
+
+}
+
+
+
+.hero h1{
+
+font-size:65px;
+
+font-weight:900;
+
+margin-bottom:20px;
+
+text-transform:uppercase;
+
+}
+
+
+
+.hero h1 span{
+
+color:#00aaff;
+
+}
+
+
+
+.hero p{
+
+font-size:20px;
+
+max-width:750px;
+
+margin:auto;
+
+line-height:1.8;
+
+color:#ddd;
+
+margin-bottom:35px;
+
+}
+
+
+
+
+
+/* BUTTONS */
+
+
+.btn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+border-radius:50px;
+
+font-size:18px;
+
+font-weight:bold;
+
+text-decoration:none;
+
+margin:10px;
+
+transition:.3s;
+
+}
+
+
+
+.btn-primary{
+
+background:#00aaff;
+
+color:white;
+
+}
+
+
+
+.btn-primary:hover{
+
+background:white;
+
+color:#00aaff;
+
+}
+
+
+
+.btn-outline{
+
+border:2px solid #00aaff;
+
+color:white;
+
+}
+
+
+
+.btn-outline:hover{
+
+background:#00aaff;
+
+}
+
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:768px){
+
+
+nav{
+
+flex-direction:column;
+
+}
+
+
+nav ul{
+
+margin-top:20px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+
+nav ul li{
+
+margin:10px;
+
+}
+
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+
+.hero p{
+
+font-size:16px;
+
+}
+
+
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- NAVBAR -->
+
+
+<nav>
+
+
+<div class="logo">
+
+VKDEL<span>x</span>FITNESS
+
+</div>
+
+
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#services">Services</a></li>
+
+<li><a href="#workout">Workout</a></li>
+
+<li><a href="#diet">Diet</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+
+</nav>
+
+
+
+
+
+
+<!-- HERO -->
+
+
+<section class="hero" id="home">
+
+
+<div>
+
+
+<h1>
+
+Build Your <span>Best Body</span>
+
+</h1>
+
+
+
+<p>
+
+Professional workout programs, exercise guides and nutrition plans to help you achieve your fitness goals.
+
+</p>
+
+
+
+
+<a href="#workout" class="btn btn-primary">
+
+Start Training
+
+</a>
+
+
+
+<a href="#contact" class="btn btn-outline">
+
+Join Now
+
+</a>
+
+
+
+</div>
+
+
+</section>
+<!-- PART 2 CSS -->
+
+<style>
+
+
+/* ABOUT */
+
+
+.about{
+
+padding:90px 8%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:60px;
+
+background:#111;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.about img{
+
+width:450px;
+
+max-width:100%;
+
+border-radius:25px;
+
+box-shadow:0 0 30px rgba(0,170,255,.3);
+
+}
+
+
+
+.about-text{
+
+max-width:550px;
+
+}
+
+
+
+.section-title{
+
+font-size:45px;
+
+color:#00aaff;
+
+margin-bottom:25px;
+
+}
+
+
+
+.about-text p{
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#ccc;
+
+}
+
+
+
+
+
+
+/* SERVICES */
+
+
+.services{
+
+padding:90px 8%;
+
+text-align:center;
+
+background:#080808;
+
+}
+
+
+
+.cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+margin-top:50px;
+
+}
+
+
+
+.card{
+
+
+width:300px;
+
+background:#151515;
+
+padding:35px;
+
+border-radius:20px;
+
+border:1px solid #222;
+
+transition:.3s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+border-color:#00aaff;
+
+}
+
+
+
+.card h3{
+
+font-size:25px;
+
+color:#00aaff;
+
+margin-bottom:15px;
+
+}
+
+
+
+.card p{
+
+color:#bbb;
+
+line-height:1.7;
+
+}
+
+
+
+
+
+/* WORKOUT */
+
+
+.workout{
+
+padding:90px 8%;
+
+background:#111;
+
+text-align:center;
+
+}
+
+
+
+.workout-box{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+margin-top:50px;
+
+}
+
+
+
+.workout-card{
+
+width:300px;
+
+background:#181818;
+
+border-radius:20px;
+
+overflow:hidden;
+
+transition:.3s;
+
+}
+
+
+
+.workout-card:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+.workout-card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+}
+
+
+
+.workout-card h3{
+
+color:#00aaff;
+
+font-size:25px;
+
+padding:20px 10px 10px;
+
+}
+
+
+
+.workout-card p{
+
+padding:0 20px 25px;
+
+color:#ccc;
+
+line-height:1.6;
+
+}
+
+
+
+
+
+/* DIET */
+
+
+.diet{
+
+padding:90px 8%;
+
+background:#080808;
+
+text-align:center;
+
+}
+
+
+
+.diet-box{
+
+display:flex;
+
+justify-content:center;
+
+gap:30px;
+
+flex-wrap:wrap;
+
+margin-top:50px;
+
+}
+
+
+
+.diet-card{
+
+width:300px;
+
+background:#151515;
+
+padding:35px;
+
+border-radius:20px;
+
+}
+
+
+
+.diet-card h3{
+
+color:#00aaff;
+
+font-size:26px;
+
+margin-bottom:15px;
+
+}
+
+
+
+.diet-card p{
+
+color:#ccc;
+
+line-height:1.7;
+
+}
+
+
+
+</style>
+
+
+
+
+
+<!-- ABOUT SECTION -->
+
+
+<section class="about" id="about">
+
+
+<div>
+
+
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80">
+
+</div>
+
+
+
+<div class="about-text">
+
+
+<h2 class="section-title">
+
+About VKDELxFITNESS
+
+</h2>
+
+
+
+<p>
+
+VKDELxFITNESS is a complete fitness platform where you can learn professional workouts, follow proper diet plans and build a stronger lifestyle with guided training programs.
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- SERVICES SECTION -->
+
+
+<section class="services" id="services">
+
+
+<h2 class="section-title">
+
+Our Services
+
+</h2>
+
+
+
+
+<div class="cards">
+
+
+<a href="strengthtraining.html" style="text-decoration:none; color:white;">
+
+<div class="card">
+
+<h3>🏋 Strength Training</h3>
+
+<p>
+Build muscle, increase power and improve your overall strength with planned workouts.
+</p>
+
+</div>
+
+</a>
+
+
+
+
+<a href="nutritionplans.html" style="text-decoration:none; color:white;">
+
+<div class="card">
+
+<h3>🥗 Nutrition Plans</h3>
+
+<p>
+Balanced diet guidance for muscle gain, fitness and healthy lifestyle.
+</p>
+
+</div>
+
+</a>
+
+
+
+
+<a href="exerciseguides.html" style="text-decoration:none; color:white;">
+
+<div class="card">
+
+<h3>📘 Exercise Guides</h3>
+
+<p>
+Learn proper exercise techniques, correct form and training tips.
+</p>
+
+</div>
+
+</a>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- WORKOUT SECTION -->
+
+
+<section class="workout" id="workout">
+
+
+<h2 class="section-title">
+
+Workout Programs
+
+</h2>
+
+
+
+
+<div class="workout-box">
+
+
+<a href="chest.html" style="text-decoration:none; color:white;">
+
+<div class="workout-card">
+
+<img src="https://www.mlesk.com/img/large/1908_49647-musculo-peitoral-menor-ajuda-puxar.jpg">
+
+<h3>Chest Workout</h3>
+
+<p>
+Click for more details
+</p>
+
+</div>
+
+</a>
+
+
+
+
+
+<a href="back.html" style="text-decoration:none; color:white;">
+
+<div class="workout-card">
+
+<img src="https://image.boxrox.com/2024/08/Back-muscles.jpg">
+
+<h3>Back Workout</h3>
+
+<p>
+Click for more details
+</p>
+
+</div>
+
+</a>
+
+
+
+
+
+
+
+
+<a href="legs.html" style="text-decoration:none; color:white;">
+
+<div class="workout-card">
+
+<img src="https://criticalbody.com/wp-content/uploads/2022/01/biggest-legs-in-bodybuilding-jan22.jpg">
+
+<h3>Leg Workout</h3>
+
+<p>
+Click for more details
+</p>
+
+</div>
+
+</a>
+
+
+
+
+
+
+
+<a href="arms.html" style="text-decoration:none; color:white;">
+
+<div class="workout-card">
+
+<img src="https://images.wallpapersden.com/image/download/bodybuilder-muscles_bGVnbWWUmZqaraWkpJRoZWVlrWdlZWU.jpg">
+
+<h3>Arms Workout</h3>
+
+<p>
+Click for more details
+</p>
+
+</div>
+
+</a>
+
+<a href="shoulders.html" style="text-decoration:none; color:white;">
+
+<div class="workout-card">
+
+<img src="https://fitnessvolt.com/wp-content/uploads/2017/01/best-shoulder-exercise.jpg">
+
+<h3>Shoulders Workout</h3>
+
+<p>
+Click for more details
+</p>
+
+</div>
+
+</a>
+
+<a href="core.html" style="text-decoration:none; color:white;">
+
+<div class="workout-card">
+
+<img src="https://www.uksarms.com/wp-content/uploads/2024/12/sarms-for-lean-muscle.jpg">
+
+<h3>Core Workout</h3>
+
+<p>
+Click for more details
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- DIET SECTION -->
+
+
+<section class="diet" id="diet">
+
+
+<h2 class="section-title">
+
+Fitness Diet Plans
+
+</h2>
+
+
+
+
+<div class="diet-box">
+
+
+<div class="diet-box">
+
+
+<a href="weightloss.html" style="text-decoration:none; color:white;">
+
+<div class="diet-card">
+
+<h3>⚖️ Weight Loss</h3>
+
+<p>
+
+Healthy calorie control meals with high protein nutrition.
+
+</p>
+
+</div>
+
+</a>
+
+
+
+
+
+<a href="musclegain.html" style="text-decoration:none; color:white;">
+
+<div class="diet-card">
+
+<h3>💪 Muscle Gain</h3>
+
+<p>
+
+Protein rich diet plan to support muscle growth.
+
+</p>
+
+</div>
+
+</a>
+
+
+
+
+
+<a href="dailyfitness.html" style="text-decoration:none; color:white;">
+
+<div class="diet-card">
+
+<h3>🥗 Daily Fitness</h3>
+
+<p>
+
+Simple balanced meals for energy and performance.
+
+</p>
+
+</div>
+
+</a>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+<!-- BMI CALCULATOR -->
+
+
+<style>
+
+
+.bmi{
+
+padding:90px 8%;
+
+background:#111;
+
+text-align:center;
+
+}
+
+
+
+.bmi-box{
+
+max-width:500px;
+
+margin:auto;
+
+background:#151515;
+
+padding:40px;
+
+border-radius:25px;
+
+}
+
+
+
+.bmi input{
+
+width:100%;
+
+padding:15px;
+
+margin:10px 0;
+
+border-radius:10px;
+
+border:none;
+
+font-size:16px;
+
+}
+
+
+
+.bmi button{
+
+background:#00aaff;
+
+color:white;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:30px;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+
+
+#result{
+
+margin-top:20px;
+
+font-size:20px;
+
+color:#00aaff;
+
+}
+
+
+
+
+
+/* CONTACT */
+
+
+.contact{
+
+padding:90px 8%;
+
+background:#080808;
+
+text-align:center;
+
+}
+
+
+
+.contact form{
+
+max-width:600px;
+
+margin:auto;
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+
+
+.contact input,
+.contact textarea{
+
+padding:15px;
+
+border-radius:10px;
+
+border:none;
+
+font-size:16px;
+
+}
+
+
+
+.contact button{
+
+background:#00aaff;
+
+color:white;
+
+border:none;
+
+padding:15px;
+
+border-radius:30px;
+
+font-size:18px;
+
+}
+
+
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#000;
+
+padding:30px;
+
+text-align:center;
+
+color:#aaa;
+
+}
+
+
+
+
+
+/* WHATSAPP */
+
+
+.whatsapp{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+background:#25D366;
+
+color:white;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+}
+
+
+</style>
+
+
+
+
+
+
+
+
+<!-- BMI SECTION -->
+
+
+<section class="bmi">
+
+
+<h2 class="section-title">
+
+BMI Calculator
+
+</h2>
+
+
+
+
+<div class="bmi-box">
+
+
+<input type="number" id="weight" placeholder="Weight (kg)">
+
+
+<input type="number" id="height" placeholder="Height (cm)">
+
+
+
+<button onclick="calculateBMI()">
+
+Calculate BMI
+
+</button>
+
+
+
+<p id="result"></p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- CONTACT SECTION -->
+
+
+<section class="contact" id="contact">
+
+
+<h2 class="section-title">
+
+Contact Us
+
+</h2>
+
+
+
+
+<form action="https://formsubmit.co/vkdel2025@gmail.com" method="POST">
+
+
+<input 
+type="text" 
+name="name" 
+placeholder="Your Name" 
+required>
+
+
+<input 
+type="email" 
+name="email" 
+placeholder="Your Email" 
+required>
+
+
+<textarea 
+name="message" 
+rows="5" 
+placeholder="Your Message" 
+required></textarea>
+
+
+<button type="submit">
+
+Send Message
+
+</button>
+
+
+</form>
+
+
+
+
+
+
+<!-- WHATSAPP BUTTON -->
+
+
+<a class="whatsapp" href="https://wa.me/923137301890" target="_blank">
+
+💬
+
+</a>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer>
+
+
+<p>
+
+© 2026 VKDELxFITNESS | Premium Fitness Platform
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+
+<script>
+
+
+function calculateBMI(){
+
+let weight = document.getElementById("weight").value;
+let height = document.getElementById("height").value;
+
+
+if(weight=="" || height==""){
+alert("Please enter your weight and height");
+return;
+}
+
+
+height = height / 100;
+
+
+let bmi = weight / (height * height);
+
+
+let message="";
+
+
+if(bmi < 18.5){
+message="Underweight";
+}
+else if(bmi < 25){
+message="Normal Weight";
+}
+else if(bmi < 30){
+message="Overweight";
+}
+else{
+message="Obese";
+}
+
+
+document.getElementById("result").innerHTML =
+
+"Your BMI is: " + bmi.toFixed(2) + "<br>" + message;
+
+
+}
+
+
+</script>
+
+
+
+
+
+
+</body>
+
+</html>
